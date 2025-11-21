@@ -1,14 +1,14 @@
 # Maintainer: Bruno Goncalves <bigbruno@gmail.com>
 
 pkgname=grub-btrfs-timeshift
-pkgver=$(date +%Y.%m.%d)
-pkgrel=$(date +%H%M)
+pkgver=2025.08.23
+pkgrel=0124
 arch=('any')
 license=('GPL')
 url="https://github.com/biglinux/grub-btrfs-timeshift"
 pkgdesc="Fix to timeshift and refresh grub configuration after new snapshot"
 depends=('timeshift' 'grub-btrfs' 'inotify-tools' 'python-gobject' 'python-psutil' 'libadwaita')
-source=("git+https://github.com/biglinux/grub-btrfs-timeshift.git")
+source=("git+https://github.com/biglinux/grub-btrfs-timeshift.git#branch=stable-2025-08-22_22-19")
 md5sums=(SKIP)
 if [ -e "${pkgname}.install" ];then
     install=${pkgname}.install
